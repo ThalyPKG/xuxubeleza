@@ -121,17 +121,26 @@ def quiz9():
 def quiz10():
     if request.method == "POST":
         if request.form["resposta"] == "Thalys":
-            return redirect(url_for("vitoria"))
+            session["finalizou"] = True
+            return redirect(url_for("index"))
         return redirect(url_for("erro"))
     return render_template("quiz10.html")
 
 @app.route("/index")
 def index():
+    if not session.get("finalizou"):
+        return redirect(url_for("login"))
     return render_template("index.html")
 
 @app.route("/vitoria")
 def vitoria():
     return render_template("vitoria.html")
+
+@app.route("/logout")
+def logout():
+    session.clear()
+    return redirect(url_for("login"))
+
 
 
 
