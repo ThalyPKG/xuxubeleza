@@ -1,0 +1,908 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Nossa História</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/final.css') }}">
+</head>
+<body>
+
+<!-- 🎵 PLAYER RETRÔ -->
+<section class="music-player">
+  <div class="vinyl-container">
+    <div class="vinyl">
+      <img id="cover" src="">
+    </div>
+  </div>
+
+  <div class="music-info">
+    <h3 id="music-title">Música</h3>
+
+    <div class="controls">
+      <button onclick="prevMusic()">⏮</button>
+      <button onclick="toggleMusic()">⏯</button>
+      <button onclick="nextMusic()">⏭</button>
+    </div>
+
+    <input
+      type="range"
+      id="progress"
+      value="0"
+      min="0"
+      max="100"
+      step="1"
+    >
+  </div>
+
+  <audio id="audio"></audio>
+</section>
+
+<!-- CONTEÚDO -->
+<main>
+
+    <h1 clasFavoritas ✨</h1>
+
+    <section class="card">
+
+    <div class="carousel carousel-modern">
+        <div class="carousel-track">
+
+            <div class="slide">
+                <img src="{{ url_for('static', filename='media/pack1/foto.jpg') }}">
+                <h2>Favoritas ✨ </h2>
+                <p>As minhas e as suas fotos favoritas</p>
+            </div>
+
+            <div class="slide">
+                <img src="{{ url_for('static', filename='media/pack1/foto1.jpg') }}">
+                <h2>Favoritas ✨ </h2>
+                <p>As minhas e as suas fotos favoritas</p>
+            </div>
+
+            <div class="slide">
+                <img src="{{ url_for('static', filename='media/pack1/foto2.jpg') }}">
+                <h2>Favoritas ✨ </h2>
+                <p>As minhas e as suas fotos favoritas</p>
+            </div>
+
+            <div class="slide">
+                <img src="{{ url_for('static', filename='media/pack1/foto3.jpg') }}">
+                <h2>Favoritas ✨ </h2>
+                <p>As minhas e as suas fotos favoritas</p>
+            </div>
+
+            <div class="slide">
+                <img src="{{ url_for('static', filename='media/pack1/foto4.jpg') }}">
+                <h2>Favoritas ✨ </h2>
+                <p>As minhas e as suas fotos favoritas</p>
+            </div>
+
+            <div class="slide">
+                <img src="{{ url_for('static', filename='media/pack1/foto5.jpg') }}">
+                <h2>Favoritas ✨ </h2>
+                <p>As minhas e as suas fotos favoritas</p>
+            </div>
+
+            <div class="slide">
+                <img src="{{ url_for('static', filename='media/pack1/foto6.jpg') }}">
+                <h2>Favoritas ✨ </h2>
+                <p>As minhas e as suas fotos favoritas</p>
+            </div>
+
+            <div class="slide">
+                <img src="{{ url_for('static', filename='media/pack1/foto7.jpg') }}">
+                <h2>Favoritas ✨ </h2>
+                <p>As minhas e as suas fotos favoritas</p>
+            </div>
+
+            <div class="slide">
+                <img src="{{ url_for('static', filename='media/pack1/foto8.jpg') }}">
+                <h2>Favoritas ✨ </h2>
+                <p>As minhas e as suas fotos favoritas</p>
+            </div>
+
+            <div class="slide">
+                <img src="{{ url_for('static', filename='media/pack1/foto9.jpg') }}">
+                <h2>Favoritas ✨ </h2>
+                <p>As minhas e as suas fotos favoritas</p>
+            </div>
+
+            <div class="slide">
+                <img src="{{ url_for('static', filename='media/pack1/foto10.jpg') }}">
+                <h2>Favoritas ✨ </h2>
+                <p>As minhas e as suas fotos favoritas</p>
+            </div>
+
+            <div class="slide">
+                <img src="{{ url_for('static', filename='media/pack1/foto11.jpg') }}">
+                <h2>Favoritas ✨ </h2>
+                <p>As minhas e as suas fotos favoritas</p>
+            </div>
+
+            <div class="slide">
+                <img src="{{ url_for('static', filename='media/pack1/foto12.jpg') }}">
+                <h2>Favoritas ✨ </h2>
+                <p>As minhas e as suas fotos favoritas</p>
+            </div>
+
+            <div class="slide">
+                <img src="{{ url_for('static', filename='media/pack1/foto13.jpg') }}">
+                <h2>Favoritas ✨ </h2>
+                <p>As minhas e as suas fotos favoritas</p>
+            </div>
+
+            <div class="slide">
+                <img src="{{ url_for('static', filename='media/pack1/foto14.jpg') }}">
+                <h2>Favoritas ✨ </h2>
+                <p>As minhas e as suas fotos favoritas</p>
+            </div>
+
+            <div class="slide">
+                <img src="{{ url_for('static', filename='media/pack1/foto15.jpg') }}">
+                <h2>Favoritas ✨ </h2>
+                <p>As minhas e as suas fotos favoritas</p>
+            </div>
+
+            <div class="slide">
+                <img src="{{ url_for('static', filename='media/pack1/foto16.jpg') }}">
+                <h2>Favoritas ✨ </h2>
+                <p>As minhas e as suas fotos favoritas</p>
+            </div>
+
+            <div class="slide">
+                <img src="{{ url_for('static', filename='media/pack1/foto17.jpg') }}">
+                <h2>Favoritas ✨ </h2>
+                <p>As minhas e as suas fotos favoritas</p>
+            </div>
+
+            <div class="slide">
+                <img src="{{ url_for('static', filename='media/pack1/foto18.jpg') }}">
+                <h2>Favoritas ✨ </h2>
+                <p>As minhas e as suas fotos favoritas</p>
+            </div>
+
+            <div class="slide">
+                <img src="{{ url_for('static', filename='media/pack1/foto19.jpg') }}">
+                <h2>Favoritas ✨ </h2>
+                <p>As minhas e as suas fotos favoritas</p>
+            </div>
+
+            <div class="slide">
+                <img src="{{ url_for('static', filename='media/pack1/foto20.jpg') }}">
+                <h2>Favoritas ✨ </h2>
+                <p>As minhas e as suas fotos favoritas</p>
+            </div>
+
+            <div class="slide">
+                <img src="{{ url_for('static', filename='media/pack1/foto21.jpg') }}">
+                <h2>Favoritas ✨ </h2>
+                <p>As minhas e as suas fotos favoritas</p>
+            </div>
+
+            <div class="slide">
+                <img src="{{ url_for('static', filename='media/pack1/foto22.jpg') }}">
+                <h2>Favoritas ✨ </h2>
+                <p>As minhas e as suas fotos favoritas</p>
+            </div>
+
+            <div class="slide">
+                <img src="{{ url_for('static', filename='media/pack1/foto23.jpg') }}">
+                <h2>Favoritas ✨ </h2>
+                <p>As minhas e as suas fotos favoritas</p>
+            </div>
+
+            <div class="slide">
+                <img src="{{ url_for('static', filename='media/pack1/foto24.jpg') }}">
+                <h2>Favoritas ✨ </h2>
+                <p>As minhas e as suas fotos favoritas</p>
+            </div>
+
+            <div class="slide">
+                <img src="{{ url_for('static', filename='media/pack1/foto25.jpg') }}">
+                <h2>Favoritas ✨ </h2>
+                <p>As minhas e as suas fotos favoritas</p>
+            </div>
+
+            <div class="slide">
+                <img src="{{ url_for('static', filename='media/pack1/foto26.jpg') }}">
+                <h2>Favoritas ✨ </h2>
+                <p>As minhas e as suas fotos favoritas</p>
+            </div>
+
+            <div class="slide">
+                <img src="{{ url_for('static', filename='media/pack1/foto27.jpg') }}">
+                <h2>Favoritas ✨ </h2>
+                <p>As minhas e as suas fotos favoritas</p>
+            </div>
+
+            <div class="slide">
+                <img src="{{ url_for('static', filename='media/pack1/foto28.jpg') }}">
+                <h2>Favoritas ✨ </h2>
+                <p>As minhas e as suas fotos favoritas</p>
+            </div>
+
+            <div class="slide">
+                <img src="{{ url_for('static', filename='media/pack1/foto29.jpg') }}">
+                <h2>Favoritas ✨ </h2>
+                <p>As minhas e as suas fotos favoritas</p>
+            </div>
+
+            <div class="slide">
+                <img src="{{ url_for('static', filename='media/pack1/foto30.jpg') }}">
+                <h2>Favoritas ✨ </h2>
+                <p>As minhas e as suas fotos favoritas</p>
+            </div>
+
+            <div class="slide">
+                <img src="{{ url_for('static', filename='media/pack1/foto31.jpg') }}">
+                <h2>Favoritas ✨ </h2>
+                <p>As minhas e as suas fotos favoritas</p>
+            </div>
+
+            <div class="slide">
+                <img src="{{ url_for('static', filename='media/pack1/foto32.jpg') }}">
+                <h2>Favoritas ✨ </h2>
+                <p>As minhas e as suas fotos favoritas</p>
+            </div>
+
+            <div class="slide">
+                <img src="{{ url_for('static', filename='media/pack1/foto33.jpg') }}">
+                <h2>Favoritas ✨ </h2>
+                <p>As minhas e as suas fotos favoritas</p>
+            </div>
+
+            <div class="slide">
+                <img src="{{ url_for('static', filename='media/pack1/foto34.jpg') }}">
+                <h2>Favoritas ✨ </h2>
+                <p>As minhas e as suas fotos favoritas</p>
+            </div>
+
+            <div class="slide">
+                <img src="{{ url_for('static', filename='media/pack1/foto35.jpg') }}">
+                <h2>Favoritas ✨ </h2>
+                <p>As minhas e as suas fotos favoritas</p>
+            </div>
+
+            <div class="slide">
+                <img src="{{ url_for('static', filename='media/pack1/foto36.jpg') }}">
+                <h2>Favoritas ✨ </h2>
+                <p>As minhas e as suas fotos favoritas</p>
+            </div>
+
+            <div class="slide">
+                <img src="{{ url_for('static', filename='media/pack1/foto37.jpg') }}">
+                <h2>Favoritas ✨ </h2>
+                <p>As minhas e as suas fotos favoritas</p>
+            </div>
+
+            <div class="slide">
+                <img src="{{ url_for('static', filename='media/pack1/foto38.jpg') }}">
+                <h2>Favoritas ✨ </h2>
+                <p>As minhas e as suas fotos favoritas</p>
+            </div>
+        </div>
+
+        <div class="carousel-dots"></div>
+        
+    </div>
+
+
+</section>
+
+    <section class="carousel-modern carousel">
+
+  <div class="carousel-track">
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack2/foto1.jpg') }}">
+      <h2>Engraçadas😂</h2>
+      <p>As nossas fotinhas engraçadinhas que eu amo</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack2/foto2.jpg') }}">
+      <h2>Engraçadas😂</h2>
+      <p>As nossas fotinhas engraçadinhas que eu amo</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack2/foto3.jpg') }}">
+      <h2>Engraçadas😂</h2>
+      <p>As nossas fotinhas engraçadinhas que eu amo</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack2/foto4.jpg') }}">
+      <h2>Engraçadas😂</h2>
+      <p>As nossas fotinhas engraçadinhas que eu amo</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack2/foto5.jpg') }}">
+      <h2>Engraçadas😂</h2>
+      <p>As nossas fotinhas engraçadinhas que eu amo</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack2/foto6.jpg') }}">
+      <h2>Engraçadas😂</h2>
+      <p>As nossas fotinhas engraçadinhas que eu amo</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack2/foto7.jpg') }}">
+      <h2>Engraçadas😂</h2>
+      <p>As nossas fotinhas engraçadinhas que eu amo</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack2/foto8.jpg') }}">
+      <h2>Engraçadas😂</h2>
+      <p>As nossas fotinhas engraçadinhas que eu amo</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack2/foto9.jpg') }}">
+      <h2>Engraçadas😂</h2>
+      <p>As nossas fotinhas engraçadinhas que eu amo</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack2/foto10.jpg') }}">
+      <h2>Engraçadas😂</h2>
+      <p>As nossas fotinhas engraçadinhas que eu amo</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack2/foto11.jpg') }}">
+      <h2>Engraçadas😂</h2>
+      <p>As nossas fotinhas engraçadinhas que eu amo</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack2/foto12.jpg') }}">
+      <h2>Engraçadas😂</h2>
+      <p>As nossas fotinhas engraçadinhas que eu amo</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack2/foto13.jpg') }}">
+      <h2>Engraçadas😂</h2>
+      <p>As nossas fotinhas engraçadinhas que eu amo</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack2/foto14.jpg') }}">
+      <h2>Engraçadas😂</h2>
+      <p>As nossas fotinhas engraçadinhas que eu amo</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack2/foto15.jpg') }}">
+      <h2>Engraçadas😂</h2>
+      <p>As nossas fotinhas engraçadinhas que eu amo</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack2/foto16.jpg') }}">
+      <h2>Engraçadas😂</h2>
+      <p>As nossas fotinhas engraçadinhas que eu amo</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack2/foto17.jpg') }}">
+      <h2>Engraçadas😂</h2>
+      <p>As nossas fotinhas engraçadinhas que eu amo</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack2/foto18.jpg') }}">
+      <h2>Engraçadas😂</h2>
+      <p>As nossas fotinhas engraçadinhas que eu amo</p>
+    </div>
+  </div>
+
+  <div class="carousel-dots"></div>
+
+</section>
+
+<section class="carousel-modern carousel">
+
+  <div class="carousel-track">
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack3/foto1.jpg') }}">
+      <h2>Escola 🏫</h2>
+      <p>Lugar em que eu conheci o Meu Amor</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack3/foto2.jpg') }}">
+      <h2>Escola 🏫</h2>
+      <p>Lugar em que eu conheci o Meu Amor</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack3/foto3.jpg') }}">
+      <h2>Escola 🏫</h2>
+      <p>Lugar em que eu conheci o Meu Amor</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack3/foto4.jpg') }}">
+      <h2>Escola 🏫</h2>
+      <p>Lugar em que eu conheci o Meu Amor</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack3/foto5.jpg') }}">
+      <h2>Escola 🏫</h2>
+      <p>Lugar em que eu conheci o Meu Amor</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack3/foto6.jpg') }}">
+      <h2>Escola 🏫</h2>
+      <p>Lugar em que eu conheci o Meu Amor</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack3/foto7.jpg') }}">
+      <h2>Escola 🏫</h2>
+      <p>Lugar em que eu conheci o Meu Amor</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack3/foto8.jpg') }}">
+      <h2>Escola 🏫</h2>
+      <p>Lugar em que eu conheci o Meu Amor</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack3/foto9.jpg') }}">
+      <h2>Escola 🏫</h2>
+      <p>Lugar em que eu conheci o Meu Amor</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack3/foto10.jpg') }}">
+      <h2>Escola 🏫</h2>
+      <p>Lugar em que eu conheci o Meu Amor</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack3/foto11.jpg') }}">
+      <h2>Escola 🏫</h2>
+      <p>Lugar em que eu conheci o Meu Amor</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack3/foto12.jpg') }}">
+      <h2>Escola 🏫</h2>
+      <p>Lugar em que eu conheci o Meu Amor</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack3/foto13.jpg') }}">
+      <h2>Escola 🏫</h2>
+      <p>Lugar em que eu conheci o Meu Amor</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack3/foto14.jpg') }}">
+      <h2>Escola 🏫</h2>
+      <p>Lugar em que eu conheci o Meu Amor</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack3/foto15.jpg') }}">
+      <h2>Escola 🏫</h2>
+      <p>Lugar em que eu conheci o Meu Amor</p>
+    </div>
+  </div>
+
+  <div class="carousel-dots"></div>
+
+</section>
+
+<section class="carousel-modern carousel">
+
+  <div class="carousel-track">
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack4/foto1.jpg') }}">
+      <h2>Meu Neném ❤️😍</h2>
+      <p>Algumas fotinhas do meu xuxuzinho</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack4/foto2.jpg') }}">
+      <h2>Meu Neném ❤️😍</h2>
+      <p>Algumas fotinhas do meu xuxuzinho</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack4/foto3.jpg') }}">
+      <h2>Meu Neném ❤️😍</h2>
+      <p>Algumas fotinhas do meu xuxuzinho</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack4/foto4.jpg') }}">
+      <h2>Meu Neném ❤️😍</h2>
+      <p>Algumas fotinhas do meu xuxuzinho</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack4/foto5.jpg') }}">
+      <h2>Meu Neném ❤️😍</h2>
+      <p>Algumas fotinhas do meu xuxuzinho</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack4/foto6.jpg') }}">
+      <h2>Meu Neném ❤️😍</h2>
+      <p>Algumas fotinhas do meu xuxuzinho</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack4/foto7.jpg') }}">
+      <h2>Meu Neném ❤️😍</h2>
+      <p>Algumas fotinhas do meu xuxuzinho</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack4/foto8.jpg') }}">
+      <h2>Meu Neném ❤️😍</h2>
+      <p>Algumas fotinhas do meu xuxuzinho</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack4/foto9.jpg') }}">
+      <h2>Meu Neném ❤️😍</h2>
+      <p>Algumas fotinhas do meu xuxuzinho</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack4/foto10.jpg') }}">
+      <h2>Meu Neném ❤️😍</h2>
+      <p>Algumas fotinhas do meu xuxuzinho</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack4/foto11.jpg') }}">
+      <h2>Meu Neném ❤️😍</h2>
+      <p>Algumas fotinhas do meu xuxuzinho</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack4/foto12.jpg') }}">
+      <h2>Meu Neném ❤️😍</h2>
+      <p>Algumas fotinhas do meu xuxuzinho</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack4/foto13.jpg') }}">
+      <h2>Meu Neném ❤️😍</h2>
+      <p>Algumas fotinhas do meu xuxuzinho</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack4/foto14.jpg') }}">
+      <h2>Meu Neném ❤️😍</h2>
+      <p>Algumas fotinhas do meu xuxuzinho</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack4/foto15.jpg') }}">
+      <h2>Meu Neném ❤️😍</h2>
+      <p>Algumas fotinhas do meu xuxuzinho</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack4/foto16.jpg') }}">
+      <h2>Meu Neném ❤️😍</h2>
+      <p>Algumas fotinhas do meu xuxuzinho</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack4/foto17.jpg') }}">
+      <h2>Meu Neném ❤️😍</h2>
+      <p>Algumas fotinhas do meu xuxuzinho</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack4/foto18.jpg') }}">
+      <h2>Meu Neném ❤️😍</h2>
+      <p>Algumas fotinhas do meu xuxuzinho</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack4/foto19.jpg') }}">
+      <h2>Meu Neném ❤️😍</h2>
+      <p>Algumas fotinhas do meu xuxuzinho</p>
+    </div>
+  </div>
+
+  <div class="carousel-dots"></div>
+
+</section>
+
+<section class="carousel-modern carousel">
+
+  <div class="carousel-track">
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack5/foto1.jpg') }}">
+      <h2>Beijos 💋</h2>
+      <p>Nossos beijinhos calientes que amo</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack5/foto2.jpg') }}">
+      <h2>Beijos 💋</h2>
+      <p>Nossos beijinhos calientes que amo</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack5/foto3.jpg') }}">
+      <h2>Beijos 💋</h2>
+      <p>Nossos beijinhos calientes que amo</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack5/foto4.jpg') }}">
+      <h2>Beijos 💋</h2>
+      <p>Nossos beijinhos calientes que amo</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack5/foto5.jpg') }}">
+      <h2>Beijos 💋</h2>
+      <p>Nossos beijinhos calientes que amo</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack5/foto6.jpg') }}">
+      <h2>Beijos 💋</h2>
+      <p>Nossos beijinhos calientes que amo</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack5/foto7.jpg') }}">
+      <h2>Beijos 💋</h2>
+      <p>Nossos beijinhos calientes que amo</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack5/foto8.jpg') }}">
+      <h2>Beijos 💋</h2>
+      <p>Nossos beijinhos calientes que amo</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack5/foto9.jpg') }}">
+      <h2>Beijos 💋</h2>
+      <p>Nossos beijinhos calientes que amo</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack5/foto10.jpg') }}">
+      <h2>Beijos 💋</h2>
+      <p>Nossos beijinhos calientes que amo</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack5/foto11.jpg') }}">
+      <h2>Beijos 💋</h2>
+      <p>Nossos beijinhos calientes que amo</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack5/foto12.jpg') }}">
+      <h2>Beijos 💋</h2>
+      <p>Nossos beijinhos calientes que amo</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack5/foto13.jpg') }}">
+      <h2>Beijos 💋</h2>
+      <p>Nossos beijinhos calientes que amo</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack5/foto14.jpg') }}">
+      <h2>Beijos 💋</h2>
+      <p>Nossos beijinhos calientes que amo</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack5/foto15.jpg') }}">
+      <h2>Beijos 💋</h2>
+      <p>Nossos beijinhos calientes que amo</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack5/foto16.jpg') }}">
+      <h2>Beijos 💋</h2>
+      <p>Nossos beijinhos calientes que amo</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack5/foto17.jpg') }}">
+      <h2>Beijos 💋</h2>
+      <p>Nossos beijinhos calientes que amo</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack5/foto18.jpg') }}">
+      <h2>Beijos 💋</h2>
+      <p>Nossos beijinhos calientes que amo</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack5/foto19.jpg') }}">
+      <h2>Beijos 💋</h2>
+      <p>Nossos beijinhos calientes que amo</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack5/foto20.jpg') }}">
+      <h2>Beijos 💋</h2>
+      <p>Nossos beijinhos calientes que amo</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack5/foto21.jpg') }}">
+      <h2>Beijos 💋</h2>
+      <p>Nossos beijinhos calientes que amo</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack5/foto22.jpg') }}">
+      <h2>Beijos 💋</h2>
+      <p>Nossos beijinhos calientes que amo</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack5/foto23.jpg') }}">
+      <h2>Beijos 💋</h2>
+      <p>Nossos beijinhos calientes que amo</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack5/foto24.jpg') }}">
+      <h2>Beijos 💋</h2>
+      <p>Nossos beijinhos calientes que amo</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack5/foto25.jpg') }}">
+      <h2>Beijos 💋</h2>
+      <p>Nossos beijinhos calientes que amo</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack5/foto26.jpg') }}">
+      <h2>Beijos 💋</h2>
+      <p>Nossos beijinhos calientes que amo</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack5/foto27.jpg') }}">
+      <h2>Beijos 💋</h2>
+      <p>Nossos beijinhos calientes que amo</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack5/foto28.jpg') }}">
+      <h2>Beijos 💋</h2>
+      <p>Nossos beijinhos calientes que amo</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack5/foto29.jpg') }}">
+      <h2>Beijos 💋</h2>
+      <p>Nossos beijinhos calientes que amo</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack5/foto30.jpg') }}">
+      <h2>Beijos 💋</h2>
+      <p>Nossos beijinhos calientes que amo</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack5/foto31.jpg') }}">
+      <h2>Beijos 💋</h2>
+      <p>Nossos beijinhos calientes que amo</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack5/foto32.jpg') }}">
+      <h2>SeguimosFavoritas ✨</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack5/foto33.jpg') }}">
+      <h2>Beijos 💋</h2>
+      <p>Nossos beijinhos calientes que amo</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack5/foto34.jpg') }}">
+      <h2>Beijos 💋</h2>
+      <p>Nossos beijinhos calientes que amo</p>
+    </div>
+
+    <div class="slide">
+      <img src="{{ url_for('static', filename='media/pack5/foto35.jpg') }}">
+      <h2>Beijos 💋</h2>
+      <p>Nossos beijinhos calientes que amo</p>
+    </div>
+
+  </div>
+
+  <div class="carousel-dots"></div> 
+
+</section>
+
+  
+    <!-- TEXTO DE TRANSIÇÃO -->
+    <div class="transicao-final">
+  <span>↓</span>
+  <p>
+    Se você chegou até aqui,<br>
+    é porque cada momento valeu a pena.
+  </p>
+  <small>
+    E o tempo só confirmou isso. 
+  </small>
+</div>
+
+
+    <!-- TIMER -->
+    <section class="timer">
+
+  <h2>Estamos juntos há</h2>
+
+  <div class="relogio">
+
+    <div class="tempo-box">
+      <span id="dias">0</span>
+      <small>Dias</small>
+    </div>
+
+    <div class="tempo-box">
+      <span id="horas">0</span>
+      <small>Horas</small>
+    </div>
+
+    <div class="tempo-box">
+      <span id="minutos">0</span>
+      <small>Minutos</small>
+    </div>
+
+    <div class="tempo-box">
+      <span id="segundos">0</span>
+      <small>Segundos</small>
+    </div>
+
+  </div>
+
+  <p class="legenda">
+    E cada seguFavoritas ✨
+  </p>
+
+</section>
+
+
+</main>
+
+<script src="{{ url_for('static', filename='js/timer.js') }}"></script>
+<script src="{{ url_for('static', filename='js/index.js') }}"></script>
+
+</body>
+</html>

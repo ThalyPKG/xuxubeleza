@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Ops...</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/quiz.css') }}">
+    <style>
+        body {
+            background: radial-gradient(circle, #7f1d1d, #020617);
+        }
+
+        .erro {
+            animation: shake .6s ease;
+        }
+
+        @keyframes shake {
+            0% { transform: translateX(0); }
+            25% { transform: translateX(-8px); }
+            50% { transform: translateX(8px); }
+            75% { transform: translateX(-6px); }
+            100% { transform: translateX(0); }
+        }
+    </style>
+</head>
+<body>
+
+<div class="quiz-card erro">
+    <h2>❌ Resposta errada</h2>
+    <p class="quiz-text">Tente novamente 😅</p>
+</div>
+
+<script>
+    setTimeout(() => {
+        window.location.href = "/quiz";
+    }, 1300);
+</script>
+
+</body>
+</html>

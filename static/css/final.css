@@ -1,0 +1,349 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', Arial, sans-serif;
+}
+
+body {
+    background: linear-gradient(180deg, #020617, #0f172a);
+    color: #fff;
+}
+
+
+
+/* 🎵 PLAYER RETRÔ */
+.music-player {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+.vinyl-container {
+  width: 220px;
+  height: 220px;
+  position: relative;
+}
+
+.vinyl {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: radial-gradient(circle, #000 60%, #222 61%);
+  overflow: hidden;
+}
+
+.vinyl img {
+  width: 55%;
+  height: 55%;
+  border-radius: 50%;
+  position: absolute;
+  top: 22.5%;
+  left: 22.5%;
+}
+
+.spinning {
+  animation: spin 5s linear infinite;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.music-info {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.music-info h3 {
+  font-weight: 500;
+  margin-bottom: 15px;
+}
+
+.controls button {
+  background: none;
+  border: none;
+  font-size: 26px;
+  color: white;
+  margin: 0 12px;
+  cursor: pointer;
+}
+
+#progress {
+  width: 220px;
+  margin-top: 15px;
+  cursor: pointer;
+}
+
+
+/* MAIN */
+main {
+    padding: 80px 16px 40px;
+    max-width: 480px;
+    margin: auto;
+}
+
+.titulo {
+    text-align: center;
+    font-size: 1.8rem;
+    margin-bottom: 40px;
+}
+
+/* CARDS */
+.card {
+    margin-bottom: 50px;
+    animation: aparecer .8s ease;
+}
+
+.card img,
+.card video {
+    width: 100%;
+    border-radius: 18px;
+    margin-bottom: 14px;
+}
+
+.card h2 {
+    font-size: 1.2rem;
+    margin-bottom: 8px;
+}
+
+.card p {
+    font-size: .95rem;
+    opacity: .9;
+}
+
+/* TRANSIÇÃO */
+.transicao {
+    text-align: center;
+    font-size: 1.1rem;
+    margin: 60px 0;
+    opacity: .85;
+}
+
+/* TIMER */
+.timer {
+    text-align: center;
+    padding: 30px 20px;
+    background: rgba(255,255,255,.05);
+    border-radius: 18px;
+}
+
+.tempo {
+    margin-top: 14px;
+    font-size: 1rem;
+}
+
+.tempo span {
+    font-weight: bold;
+    margin: 0 4px;
+}
+
+/* ANIMAÇÃO */
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.carousel {
+  width: 100%;
+  overflow: hidden;
+  margin-bottom: 40px;
+}
+
+.carousel-track {
+  display: flex;
+  gap: 16px;
+  padding: 10px 0;
+  transition: transform 0.4s ease;
+}
+
+/* SLIDE */
+.slide {
+  min-width: 100%;
+  height: min(70vh, 360px);
+  border-radius: 18px;
+  overflow: hidden;
+  flex-shrink: 0;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.35);
+  transform: scale(0.92);
+  opacity: 0.6;
+  transition: transform 0.35s ease, opacity 0.35s ease;
+  background: #000;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+.slide.active {
+  transform: scale(1);
+  opacity: 1;
+}
+
+/* IMAGEM */
+.slide img {
+  width: 100%;
+  height: 75%;
+  object-fit: cover;
+  display: block;
+  border-radius: 0; /* 👈 força imagem reta */
+  object-fit: cover;
+  object-position: center;
+}
+
+
+
+.slide h2,
+.slide p {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  margin: 0;
+  padding: 6px 12px;
+  background: rgba(0, 0, 0, 0.65);
+}
+
+.slide h2 {
+  bottom: 41px;        /* 👈 posição fixa */
+  font-size: 1rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+.slide p {
+  bottom: 22px ;           /* 👈 sempre colado */
+  font-size: 0.85rem;
+  opacity: 0.9;
+  text-align: center;
+}
+
+/* ⏳ RELÓGIO FINAL */
+.timer {
+  margin-top: 80px;
+  padding: 40px 20px;
+  text-align: center;
+  background: linear-gradient(180deg, rgba(255,255,255,0.06), rgba(255,255,255,0.02));
+  border-radius: 22px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+}
+
+.timer h2 {
+  font-size: 1.5rem;
+  margin-bottom: 25px;
+  font-weight: 600;
+}
+
+.relogio {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.tempo-box {
+  background: rgba(0,0,0,0.45);
+  border-radius: 16px;
+  padding: 14px 6px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  animation: pulse 1.5s ease-in-out infinite alternate;
+}
+
+.tempo-box span {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+.tempo-box small {
+  font-size: 0.75rem;
+  opacity: 0.75;
+  margin-top: 2px;
+}
+
+.legenda {
+  margin-top: 25px;
+  font-size: 0.95rem;
+  opacity: 0.85;
+}
+
+/* animação suave */
+@keyframes pulse {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.04);
+  }
+}
+
+/* 🌙 TRANSIÇÃO FINAL */
+.transicao-final {
+  margin: 90px 0 70px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  opacity: 0;
+  animation: aparecer 1s ease forwards;
+}
+
+.transicao-final span {
+  font-size: 1.8rem;
+  opacity: 0.6;
+  animation: flutuar 1.6s ease-in-out infinite;
+}
+
+.transicao-final p {
+  font-size: 1.25rem;
+  line-height: 1.5;
+  font-weight: 500;
+}
+
+.transicao-final small {
+  font-size: 0.9rem;
+  opacity: 0.7;
+  letter-spacing: 0.3px;
+}
+
+/* animação da setinha */
+@keyframes flutuar {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(6px); }
+}
+
+/* 🔘 DOTS DO CARROSSEL */
+.carousel-dots {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 16px;
+  padding: 6px 0;
+  overflow: visible;
+}
+
+.carousel-dots button {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(255,255,255,0.35);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.carousel-dots button.active {
+  background: #fff;
+  transform: scale(1.4);
+}
+

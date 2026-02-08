@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Pergunta 1</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/quiz.css') }}">
+</head>
+<body>
+
+<div class="quiz-card">
+    <h2>O que eu mais gosto em você?</h2>
+
+    <form method="POST">
+        <button name="resposta" value="Sorriso">😁 O sorriso</button>
+        <button name="resposta" value="Parceria">🤝 A parceria</button>
+        <button name="resposta" value="personalidade">😍 A personalidade</button>
+        <button name="resposta" value="Tudoisso">💘 Tudo isso</button>
+    </form>
+</div>
+
+</body>
+</html>

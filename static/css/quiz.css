@@ -1,0 +1,79 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: radial-gradient(circle at top, #1e293b, #020617);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+}
+
+/* CARD DO QUIZ */
+.quiz-card {
+    width: 100%;
+    max-width: 380px;
+    background: rgba(15, 23, 42, 0.95);
+    padding: 28px 22px;
+    border-radius: 18px;
+    box-shadow: 0 20px 50px rgba(0,0,0,.6);
+    animation: fadeSlide .6s ease;
+}
+
+/* ANIMAÇÃO DE ENTRADA */
+@keyframes fadeSlide {
+    from {
+        opacity: 0;
+        transform: translateY(30px) scale(.98);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.quiz-card h2 {
+    font-size: 1.3rem;
+    text-align: center;
+    margin-bottom: 22px;
+}
+
+/* BOTÕES */
+.quiz-card button {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 12px;
+    background: linear-gradient(135deg, #6366f1, #8b5cf6);
+    border: none;
+    border-radius: 14px;
+    font-size: 1rem;
+    color: #fff;
+    cursor: pointer;
+    transition: transform .15s ease, box-shadow .15s ease;
+}
+
+.quiz-card button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(99,102,241,.5);
+}
+
+.quiz-card button:active {
+    transform: scale(.97);
+}
+
+/* TEXTO INTRO */
+.quiz-text {
+    text-align: center;
+    font-size: 14px;
+    opacity: .9;
+    margin-bottom: 20px;
+}
+
+.desbloquear {
+    margin-top: 20px;
+}

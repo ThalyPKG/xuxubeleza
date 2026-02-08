@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Pergunta 1</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/quiz.css') }}">
+</head>
+<body>
+
+<div class="quiz-card">
+    <h2>O que mais me faz sentir amado?</h2>
+
+    <form method="POST">
+        <button name="resposta" value="Elogios">💬 Elogios</button>
+        <button name="resposta" value="Toque">🤗 Toque</button>
+        <button name="resposta" value="Juntos">⏳ Tempo juntos</button>
+        <button name="resposta" value="Presentes">🎁 Presentes</button>
+    </form>
+</div>
+
+</body>
+</html>

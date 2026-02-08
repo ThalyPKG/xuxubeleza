@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Parabéns!</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/quiz.css') }}">
+
+    <style>
+        body {
+            overflow: hidden;
+        }
+
+        .vitoria {
+            text-align: center;
+        }
+
+        .vitoria h1 {
+            font-size: 1.8rem;
+            margin-bottom: 12px;
+        }
+
+        .vitoria p {
+            font-size: 15px;
+            opacity: .9;
+        }
+
+        /* CONFETE */
+        .confete {
+            position: fixed;
+            width: 8px;
+            height: 8px;
+            background: hsl(var(--hue), 80%, 60%);
+            top: -10px;
+            left: var(--x);
+            animation: cair linear forwards;
+        }
+
+        @keyframes cair {
+            to {
+                transform: translateY(110vh) rotate(720deg);
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="quiz-card vitoria">
+    <h1>🎉 Parabéns!</h1>
+    <p>Você conseguiu acertar todas as perguntas 💖</p>
+    <p>Você zerou o jogo 🏆</p>
+    <a href="index">
+        <button class="desbloquear">Ir para surpresa</button>
+    </a>
+</div>
+
+<script>
+    // CRIA CONFETE
+    for (let i = 0; i < 120; i++) {
+        const confete = document.createElement("div");
+        confete.classList.add("confete");
+
+        confete.style.setProperty("--x", Math.random() * 100 + "vw");
+        confete.style.setProperty("--hue", Math.random() * 360);
+        confete.style.animationDuration = (2 + Math.random() * 2) + "s";
+
+        document.body.appendChild(confete);
+
+        setTimeout(() => confete.remove(), 4000);
+    }
+
+</script>
+
+</body>
+</html>
